@@ -11,7 +11,7 @@ A professional-grade Machine Learning system designed for precision real estate 
 
 The **Real Estate AI Valuation Engine** is more than just a regression model. It’s a comprehensive decision-support system for real estate investors and agents, providing high-accuracy price predictions and clear interpretability of feature impacts (amenities, location, condition).
 
-## ✨ Premium Features
+## Features
 
 - **Advanced Preprocessing**: Implements 3-Sigma outlier detection and robust feature engineering to handle sparse housing data.
 - **God-Tier Performance**: Optimized XGBoost regressor delivering industry-leading accuracy (91% variance explained).
